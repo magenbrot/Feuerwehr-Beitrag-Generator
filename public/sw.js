@@ -1,6 +1,6 @@
 // sw.js - Service Worker für Offline-Support
 // Cache version — bump on each release to force cache invalidation
-const CACHE_NAME = 'fw-post-2026.12.00';
+const CACHE_NAME = 'fw-post-2026.12.01';
 const urlsToCache = [
   '/',
   '/index.html',
